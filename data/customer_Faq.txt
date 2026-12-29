@@ -1,0 +1,33 @@
+Company: ABC Shopping
+
+1. Return Policy:
+Customers can return products within 7 days
+of delivery. Products must be unused and
+in original packaging.
+
+2. Refund Policy:
+Refunds will be processed within 5 to 7
+business days after the returned product
+passes quality inspection.
+
+3. Cancellation Policy:
+Customers can cancel an order before it
+is shipped. Once shipped, cancellation
+is not available.
+
+4. Shipping Policy:
+Standard delivery takes 3 to 5 business
+days. Express delivery takes 1 to 2
+business days.
+
+5. Payment Methods:
+We accept UPI, credit cards, debit cards
+and net banking.
+
+6. Damaged Products:
+Customers must report damaged products
+within 48 hours of delivery with photographs.
+
+7. Customer Support:
+Customer support is available Monday
+to Saturday, 9 AM to 6 PM.
